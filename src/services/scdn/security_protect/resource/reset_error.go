@@ -17,7 +17,7 @@ func isIgnorableResetError(err error) bool {
 
 	msg := strings.ToLower(err.Error())
 	ignorableKeywords := []string{
-		"1011000",               // database operation failed, returned when the record is already gone
+		"1011000", // database operation failed, returned when the record is already gone
 		"database operation failed",
 		"not found",
 		"notfound",
