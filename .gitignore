@@ -72,3 +72,6 @@ build/
 
 # Test configuration files
 src/**/test_config.json
+
+# WorkBuddy
+.workbuddy/

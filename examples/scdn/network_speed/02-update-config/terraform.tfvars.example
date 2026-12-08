@@ -98,7 +98,7 @@ websocket = {
 # Note: jump_url is required when status is "on"
 mobile_jump = {
   status   = "off"
-  jump_url = ""  # Required if status is "on", example: "https://example.com"
+  jump_url = "http://aa.com"
 }
 
 # Custom page configuration

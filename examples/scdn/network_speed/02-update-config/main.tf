@@ -117,9 +117,9 @@ variable "source_site_protect" {
     second = number
   })
   default = {
-    status  = "off"
-    num     = 1000
-    second  = 10
+    status = "off"
+    num    = 1000
+    second = 10
   }
 }
 
@@ -149,14 +149,14 @@ variable "https_config" {
     custom_encrypt_algorithm = list(string)
   })
   default = {
-    status                   = "on"
-    http2https               = "off"
-    http2https_port          = 443
-    http2                    = "off"
-    hsts                     = "off"
-    ocsp_stapling            = "off"
-    min_version              = "TLSv1.2"
-    ciphers_preset           = "default"
+    status          = "on"
+    http2https      = "off"
+    http2https_port = 443
+    http2           = "off"
+    hsts            = "off"
+    ocsp_stapling   = "off"
+    min_version     = "TLSv1.2"
+    ciphers_preset  = "default"
     custom_encrypt_algorithm = [
       "ECDHE-ECDSA",
       "ECDHE-RSA",
@@ -252,8 +252,8 @@ variable "upstream_check" {
     rise    = number
     timeout = number
     type    = string
-    op      = string  # Required when type is "http": "HEAD", "GET", or "AUTO"
-    path    = string  # Required when type is "http", must start with "/"
+    op      = string # Required when type is "http": "HEAD", "GET", or "AUTO"
+    path    = string # Required when type is "http", must start with "/"
   })
   default = {
     status  = "on"
@@ -303,9 +303,9 @@ resource "byteshield_scdn_network_speed_config" "example" {
 
   # Update source site protection configuration
   source_site_protect {
-    status  = var.source_site_protect.status
-    num     = var.source_site_protect.num
-    second  = var.source_site_protect.second
+    status = var.source_site_protect.status
+    num    = var.source_site_protect.num
+    second = var.source_site_protect.second
   }
 
   # Update range request configuration
